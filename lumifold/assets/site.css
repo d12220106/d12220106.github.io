@@ -321,3 +321,13 @@ i>.upRight{display:block}.recent>div:first-child .upRight{margin-inline-start:.4
 #ren .tool output{font-size:13px;letter-spacing:0}
 #ren .playrow button{padding:9px 12px}
 @media(max-width:540px){#ren .rig{left:27%}#ren .stage>img{width:28%;object-position:42% top}}
+
+#ren .stage{background:#ecedea}
+#ren .stage>img{display:none}
+#ren .rig{left:0;border:0;background:radial-gradient(ellipse at 50% 47%,#f9f9f6 0%,#e7e9e6 73%,#dcdedb)}
+#ren .tool small{font-size:.82rem;line-height:1.65}
+#ren .tool small a{text-decoration:underline;text-underline-offset:3px}
+#ren .info{padding-block:clamp(24px,3vw,60px)}
+#ren .tool{margin-top:1.2em;padding-top:1.15em}
+#ren .rigControls{margin-top:10px}
+@media(min-width:550px) and (max-width:800px){#ren .stage{height:78vw}}
