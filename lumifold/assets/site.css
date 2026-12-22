@@ -311,7 +311,7 @@ i>.upRight{display:block}.recent>div:first-child .upRight{margin-inline-start:.4
 }
 
 #ren .stage{background:#17191e}
-#ren .stage>img{width:36%;object-position:43% top}
+
 #ren .rig{left:35%;background:radial-gradient(ellipse at 48% 53%,#393f47,#181b20 76%);border-left:2px solid var(--y)}
 #ren .rig canvas{display:block}
 #ren .ends{font:12px var(--mono)}
@@ -320,10 +320,10 @@ i>.upRight{display:block}.recent>div:first-child .upRight{margin-inline-start:.4
 #ren .rigControls button:hover{background:var(--y);color:#141413}
 #ren .tool output{font-size:13px;letter-spacing:0}
 #ren .playrow button{padding:9px 12px}
-@media(max-width:540px){#ren .rig{left:27%}#ren .stage>img{width:28%;object-position:42% top}}
+
 
 #ren .stage{background:#ecedea}
-#ren .stage>img{display:none}
+
 #ren .rig{left:0;border:0;background:radial-gradient(ellipse at 50% 47%,#f9f9f6 0%,#e7e9e6 73%,#dcdedb)}
 #ren .tool small{font-size:.82rem;line-height:1.65}
 #ren .tool small a{text-decoration:underline;text-underline-offset:3px}
@@ -331,3 +331,25 @@ i>.upRight{display:block}.recent>div:first-child .upRight{margin-inline-start:.4
 #ren .tool{margin-top:1.2em;padding-top:1.15em}
 #ren .rigControls{margin-top:10px}
 @media(min-width:550px) and (max-width:800px){#ren .stage{height:78vw}}
+
+/* REN artwork and motion study */
+#ren .stage{--art:40%;background:#fff}
+#ren .renArt{display:block;position:absolute;inset:0 auto 0 0;width:var(--art);overflow:hidden;padding:0;cursor:zoom-in}
+#ren .renArt img{width:100%;height:100%;object-fit:cover;object-position:37% top;transition:transform .45s}
+#ren .renArt:focus-visible{outline:3px solid var(--ink);outline-offset:-4px}
+#ren .renArt span,.renZoom button{position:absolute;bottom:14px;left:14px;display:grid;place-items:center;background:var(--y);color:var(--ink);width:42px;height:42px}
+#ren .rig{left:var(--art);border-left:2px solid var(--ink)}
+.renZoom{padding:0;border:0;max-width:96vw;max-height:94svh;margin:auto;background:white}
+.renZoom::backdrop{background:rgba(8,9,12,.88)}
+.renZoom img{width:auto;height:auto;max-width:96vw;max-height:94svh;object-fit:contain}
+.renZoom button{inset:10px 10px auto auto;font:normal 32px/1 Arial}
+body:has(.renZoom[open]){overflow:hidden}
+@media(hover:hover){#ren .renArt:hover img{transform:scale(1.035);transform-origin:37% top}}
+@media(min-width:801px) and (min-aspect-ratio: 91/100){
+ #ren.case{grid-template-columns:61% 39%}
+ #ren .info{padding-inline:3.5vw}
+}
+@media(max-width:540px){
+ #ren .stage{--art:36%;height:85vw;min-height:260px}
+ #ren .renArt span{left:9px;bottom:9px;width:36px;height:36px}
+}

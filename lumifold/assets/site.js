@@ -364,3 +364,14 @@ if($('.feed')){
   };
   readHash();window.addEventListener('hashchange',readHash);
 }
+
+if(gallery){
+ const art=$('.renArt'),zoom=$('.renZoom');
+ if(art&&zoom){
+  let resume=false;
+  art.onclick=()=>{resume=playing;stopRig();zoom.showModal()};
+  zoom.onclick=ev=>{if(ev.target===zoom||ev.target.closest('button'))zoom.close()};
+  zoom.onclose=()=>{if(resume&&current===1&&!document.hidden)startRig()};
+  zoom.onkeydown=ev=>ev.stopPropagation();
+ }
+}
