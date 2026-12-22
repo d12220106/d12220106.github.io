@@ -309,3 +309,15 @@ i>.upRight{display:block}.recent>div:first-child .upRight{margin-inline-start:.4
  .ticker:not(.still) .belt:has(:focus-visible) .loop{animation:none!important}
  .ticker:not(.still) .belt:has(:focus-visible){overflow:auto}
 }
+
+#ren .stage{background:#17191e}
+#ren .stage>img{width:36%;object-position:43% top}
+#ren .rig{left:35%;background:radial-gradient(ellipse at 48% 53%,#393f47,#181b20 76%);border-left:2px solid var(--y)}
+#ren .rig canvas{display:block}
+#ren .ends{font:12px var(--mono)}
+#ren .rigControls{display:flex;gap:4px;flex-wrap:wrap;margin-top:16px}
+#ren .rigControls button{font-size:14px;padding:8px 6px;min-height:40px;flex:1 0 auto}
+#ren .rigControls button:hover{background:var(--y);color:#141413}
+#ren .tool output{font-size:13px;letter-spacing:0}
+#ren .playrow button{padding:9px 12px}
+@media(max-width:540px){#ren .rig{left:27%}#ren .stage>img{width:28%;object-position:42% top}}
